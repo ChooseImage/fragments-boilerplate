@@ -39,7 +39,6 @@ dist-ssr
 .pnpm-store/
 .pnpm-store/**/*
 
-src/sketches/**/*.ts
 # Dev captures written by the capture-to-disk Vite plugin
 captures/
 src/sketches/**/*.tsx
